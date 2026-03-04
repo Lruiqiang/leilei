@@ -1,0 +1,22 @@
+{
+  "home_cards": [{"title": "今日热点", "url": "https://www.myzaker.com/", "desc": "掌握全网新鲜事"},
+    {"title": "CCTV", "url": "https://tv.cctv.com/live/m/index.shtml", "desc": "央视-世界就在眼前"},
+    {"title": "全景故宫", "url": "https://pano.dpm.org.cn/", "desc": "足不出户游故宫"},
+    {"title": "分类浏览", "url": "https://virtualvacation.us/walk", "desc": "第一视角，假装我在国外浪"}
+  ],
+  "music_items": [
+    {"title": "铜钟音乐", "url": "https://tonzhon.whamon.com/", "desc": "音乐是无形的风，吹进心里最深的角落"},
+    {"title": "米兔音乐", "url": "https://www.qqmp3.vip/", "desc": "发现小众宝藏旋律"},
+    {"title": "无忧音乐", "url": "https://www.qeecc.com/", "desc": "宁静致远的音符"},
+    {"title": " 沐辰音乐", "url": "https://y.mcya.cn/", "desc": "释放内心的狂野"},
+    {"title": "DJ音乐", "url": "https://www.dj189.com/", "desc": "热爱音乐的DJ"}
+  ],
+  "movie_items": [
+    {"title": "清风影视", "url": "https://qf87.com/#/", "desc": "错过的不是缘分，是我们都没勇气"},
+    {"title": "播剧影视", "url": "https://www.ysxq.cc/", "desc": "追剧快人一步"},
+    {"title": "飞流影视", "url": "https://www.flixflop.com/", "desc": "欢声笑语伴你行"},
+    {"title": "高清影视", "url": "https://hqvod.com/", "desc": "见证真实的世界"},
+    {"title": "低端影视", "url": "https://ddys.la/", "desc": "次元壁的突破"}
+  ],
+  "config_ver": "1.0"
+}
